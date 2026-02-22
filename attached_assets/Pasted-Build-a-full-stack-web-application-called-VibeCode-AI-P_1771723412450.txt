@@ -1,0 +1,74 @@
+Build a full-stack web application called VibeCode AI.
+
+Purpose:
+An AI-powered coding mentor for beginners in Africa. The AI must teach coding step by step like a real instructor. It should not dump long explanations. It should guide the learner interactively.
+
+Tech Stack:
+	•	Backend: Node.js + Express
+	•	Frontend: React + Tailwind CSS
+	•	Database: Replit DB
+	•	AI: OpenAI API (use process.env.OPENAI_API_KEY)
+
+Core Concept:
+The AI acts as a step-by-step coding teacher.
+
+Learning Flow:
+	1.	User selects learning path:
+	•	Web Development
+	•	Python
+	•	Blockchain
+	2.	AI starts a guided lesson structured like this:
+Step 1: Explain a small concept briefly.
+Step 2: Give a tiny task.
+Step 3: Ask the user to respond with code.
+Step 4: Wait for submission.
+Step 5: Review code.
+Step 6: Give feedback.
+Step 7: Move to next step only after feedback.
+
+Important:
+The AI must not give the full solution immediately.
+It must teach gradually.
+
+System Prompt for OpenAI:
+
+“You are an encouraging coding mentor teaching beginners in Africa. Teach in small steps. Use simple language. Give short explanations. After each explanation, give a small coding task. Wait for the learner’s response before moving forward. Review their code constructively. Encourage progress and confidence. Focus on practical projects relevant to African contexts.”
+
+Frontend Requirements:
+	•	Dark theme with blue/purple glow accents
+	•	Chat-style interface
+	•	Left side: lesson steps
+	•	Right side: code editor textarea
+	•	Button: Submit Code
+	•	Display AI feedback below
+
+Backend Requirements:
+	•	Route: POST /generate-lesson
+	•	Route: POST /review-code
+	•	Store conversation history in Replit DB
+	•	Maintain session state so AI remembers lesson step
+
+Database Structure:
+
+user_id
+learning_path
+current_step
+conversation_history
+
+AI Behavior Rules:
+	•	Keep explanations under 150 words
+	•	One concept per step
+	•	One task per step
+	•	Do not overwhelm the learner
+	•	Always end with a task
+
+Deliverables:
+	•	Working backend server
+	•	React frontend with lesson UI
+	•	AI integration using OpenAI
+	•	Session-based learning flow
+	•	Clear instructions to run on Replit
+
+⸻
+
+This will force the AI to behave like a real instructor instead of a content generator.
